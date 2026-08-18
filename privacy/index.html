@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Datenschutzerklärung – GrandLineDex</title>
+<style>
+  :root {
+    --ink: #170F1F;
+    --ink2: #241733;
+    --card: #2B1C3E;
+    --lav: #F4EEFA;
+    --muted: #9C88B4;
+    --lime: #CBFF4D;
+    --coral: #FF5B45;
+    --line: rgba(244,238,250,0.10);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--ink);
+    color: var(--lav);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 24px 96px;
+  }
+  h1 {
+    font-size: 28px;
+    margin: 0 0 4px;
+    color: var(--lav);
+  }
+  .stand {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 40px;
+  }
+  h2 {
+    font-size: 18px;
+    color: var(--lime);
+    margin: 40px 0 12px;
+    padding-top: 8px;
+    border-top: 1px solid var(--line);
+  }
+  h2:first-of-type { border-top: none; padding-top: 0; }
+  p, li { color: var(--lav); font-size: 15px; }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 8px; }
+  .box {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px 20px;
+    margin: 16px 0;
+  }
+  .muted { color: var(--muted); font-size: 13px; }
+  a { color: var(--lime); }
+  code {
+    background: var(--ink2);
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 13px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Datenschutzerklärung</h1>
+  <div class="stand">GrandLineDex · Stand: 18. August 2026</div>
+
+  <p>
+    Diese Datenschutzerklärung erklärt, welche Daten die App
+    <strong>GrandLineDex</strong> verarbeitet und warum. GrandLineDex ist
+    eine App zum Verwalten einer One-Piece-Sammelkartenspiel-Sammlung mit
+    Cardmarket-Preisdaten.
+  </p>
+
+  <h2>Verantwortlicher</h2>
+  <p>
+    Kim Becker<br />
+    E-Mail: <a href="mailto:sirkimping@gmail.com">sirkimping@gmail.com</a>
+  </p>
+
+  <h2>Kurz gesagt</h2>
+  <div class="box">
+    <ul>
+      <li>Es gibt <strong>kein Benutzerkonto und keinen Login</strong>.</li>
+      <li>Deine Sammlung, Wunschliste und Ziele werden <strong>ausschließlich lokal auf deinem Gerät</strong> gespeichert — nirgendwo hochgeladen.</li>
+      <li>Die Kamera wird nur zum <strong>Scannen von Karten direkt auf deinem Gerät</strong> genutzt, Fotos verlassen dein Gerät nicht.</li>
+      <li>Es gibt <strong>keine Werbung, kein Tracking, keine Analyse-Software</strong> in der App.</li>
+    </ul>
+  </div>
+
+  <h2>Kamera-Zugriff</h2>
+  <p>
+    GrandLineDex fragt beim Scannen von Karten nach Zugriff auf deine
+    Kamera. Die Bilderkennung (Texterkennung/OCR) läuft vollständig
+    <strong>auf deinem Gerät</strong> — es werden keine Kamerabilder an
+    uns oder Dritte übertragen, gespeichert oder ausgewertet.
+  </p>
+
+  <h2>Deine Sammlungsdaten</h2>
+  <p>
+    Welche Karten du besitzt, deine Wunschliste, Sammelziele und
+    Zustands-/Preisangaben speichert die App ausschließlich lokal auf
+    deinem Gerät (im sogenannten App-Speicher). Diese Daten werden zu
+    keinem Zeitpunkt an einen Server übertragen. Löschst du die App,
+    werden auch diese Daten gelöscht.
+  </p>
+
+  <h2>Preisdaten (Server-Kommunikation)</h2>
+  <p>
+    Damit du aktuelle Marktpreise siehst, fragt die App bei einem von uns
+    betriebenen Server (<code>api.grandlinedex.com</code>) Preise für
+    bestimmte Karten ab. Dabei werden ausschließlich anonyme
+    Karten-IDs übermittelt — <strong>keine Angaben, die dich persönlich
+    identifizieren</strong>, keine Konto- oder Gerätekennung. Wie bei
+    jeder Internetverbindung üblich, wird dabei technisch deine
+    IP-Adresse für die Dauer der Anfrage übertragen; sie wird von uns
+    nicht gespeichert oder ausgewertet.
+  </p>
+  <p>
+    Die zugrundeliegenden Marktpreise stammen ursprünglich von
+    Cardmarket, aufbereitet über einen Drittanbieter-Dienst
+    (BerryWallet).
+  </p>
+
+  <h2>Kartenbilder</h2>
+  <p>
+    Kartenbilder werden von einem Cloud-Speicher (Cloudflare R2)
+    geladen. Dabei werden keine personenbezogenen Daten übertragen —
+    nur der technisch übliche Abruf einer öffentlichen Bilddatei.
+  </p>
+
+  <h2>App-Updates</h2>
+  <p>
+    GrandLineDex prüft beim Start automatisch, ob eine neue App-Version
+    verfügbar ist, über den Dienst Expo Application Services (EAS,
+    Anbieter: Expo, USA). Dabei werden technische Angaben wie
+    App-Version und Gerätetyp übermittelt, die zur Auslieferung des
+    passenden Updates nötig sind — keine personenbezogenen
+    Sammlungsdaten.
+  </p>
+
+  <h2>Keine Werbung, kein Tracking</h2>
+  <p>
+    GrandLineDex enthält aktuell keine Werbung, keine
+    Analyse-/Tracking-Software (z. B. Google Analytics) und keine
+    Weitergabe von Daten zu Marketingzwecken. Sollte sich das künftig
+    ändern, aktualisieren wir diese Erklärung entsprechend und holen,
+    wo gesetzlich nötig, deine Einwilligung ein.
+  </p>
+
+  <h2>Deine Rechte</h2>
+  <p>
+    Da wir keine personenbezogenen Daten auf unseren Servern speichern,
+    die dich identifizieren, gibt es dort in der Regel nichts, worüber
+    wir dir Auskunft geben oder was wir löschen könnten. Für Fragen zu
+    dieser Erklärung oder falls du dennoch einen Verdacht auf
+    Datenverarbeitung hast, erreichst du uns jederzeit unter der oben
+    genannten E-Mail-Adresse.
+  </p>
+
+  <h2>Änderungen dieser Erklärung</h2>
+  <p>
+    Entwickelt sich die App weiter (z. B. durch ein optionales
+    Benutzerkonto oder Werbung), passen wir diese Erklärung an und
+    weisen in der App darauf hin.
+  </p>
+
+  <p class="muted">Kontakt: sirkimping@gmail.com</p>
+</div>
+</body>
+</html>
